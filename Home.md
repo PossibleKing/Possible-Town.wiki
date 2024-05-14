@@ -1,6 +1,9 @@
-Welcome to the Possible-Town wiki!
+# Welcome to the `Possible-Town`  
 
-[_my-website_](https://phantomking.top)
-[_admin_](https://phantomking.top/wp-admin)
+***
+
+> 这是我的网站↓  
+[博客主页](https://phantomking.top) 丨 
+[_注册_](https://phantomking.top/wp-admin)
 
 
