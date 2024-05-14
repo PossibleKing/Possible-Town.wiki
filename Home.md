@@ -14,11 +14,16 @@ _短文_
 *民谣*  
 *纯音乐*
 - 视频创作
-> 
+> *杂谈*  
+_教程_  
+_科普_  
+_实况_  
+_后期向_
+
 ***
 
 > # 这是我的网站  
-[_博客主页_](https://phantomking.top) 丨 
-[~~_注册_~~](https://phantomking.top/wp-admin)
+[_`博客主页`_](https://phantomking.top) 丨 
+[~~_`注册`_~~](https://phantomking.top/wp-admin)
 
 
